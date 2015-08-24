@@ -1,5 +1,5 @@
 ![](http://www.webglstudio.org/images/logo.png)
-Welcome to the webglstudio.js wiki!
+# Welcome to the Webglstudio.js wiki!
 
 # Installation
 
